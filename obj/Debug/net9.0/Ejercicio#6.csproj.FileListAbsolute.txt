@@ -1,0 +1,14 @@
+C:\Users\makab\Documents\PROYECTOS C#\Ejercicio#6\bin\Debug\net9.0\Ejercicio#6.exe
+C:\Users\makab\Documents\PROYECTOS C#\Ejercicio#6\bin\Debug\net9.0\Ejercicio#6.deps.json
+C:\Users\makab\Documents\PROYECTOS C#\Ejercicio#6\bin\Debug\net9.0\Ejercicio#6.runtimeconfig.json
+C:\Users\makab\Documents\PROYECTOS C#\Ejercicio#6\bin\Debug\net9.0\Ejercicio#6.dll
+C:\Users\makab\Documents\PROYECTOS C#\Ejercicio#6\bin\Debug\net9.0\Ejercicio#6.pdb
+C:\Users\makab\Documents\PROYECTOS C#\Ejercicio#6\obj\Debug\net9.0\Ejercicio#6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\makab\Documents\PROYECTOS C#\Ejercicio#6\obj\Debug\net9.0\Ejercicio#6.AssemblyInfoInputs.cache
+C:\Users\makab\Documents\PROYECTOS C#\Ejercicio#6\obj\Debug\net9.0\Ejercicio#6.AssemblyInfo.cs
+C:\Users\makab\Documents\PROYECTOS C#\Ejercicio#6\obj\Debug\net9.0\Ejercicio#6.csproj.CoreCompileInputs.cache
+C:\Users\makab\Documents\PROYECTOS C#\Ejercicio#6\obj\Debug\net9.0\Ejercicio#6.dll
+C:\Users\makab\Documents\PROYECTOS C#\Ejercicio#6\obj\Debug\net9.0\refint\Ejercicio#6.dll
+C:\Users\makab\Documents\PROYECTOS C#\Ejercicio#6\obj\Debug\net9.0\Ejercicio#6.pdb
+C:\Users\makab\Documents\PROYECTOS C#\Ejercicio#6\obj\Debug\net9.0\Ejercicio#6.genruntimeconfig.cache
+C:\Users\makab\Documents\PROYECTOS C#\Ejercicio#6\obj\Debug\net9.0\ref\Ejercicio#6.dll
